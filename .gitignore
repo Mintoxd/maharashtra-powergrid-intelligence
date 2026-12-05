@@ -1,0 +1,24 @@
+01Dataset/maharashtra_electricity_cleaned.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# SQLite temporary files
+*.db-wal
+*.db-shm
+
+# Power BI temporary/lock files
+~*.pbix
