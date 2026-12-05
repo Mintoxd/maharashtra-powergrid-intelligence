@@ -135,13 +135,14 @@ The following findings are derived from the synthetic dataset:
 Maharashtra-PowerGrid-Intelligence/
 │
 ├── 01Dataset/
-│   └── maharashtra_electricity_cleaned.csv
+│   └── maharashtra_electricity_cleaned.zip
 │
 ├── 02notebooks/
 │   ├── 03eda.ipynb
 │   └── 04statistical_analysis.ipynb
 │
 ├── 03docs/
+│   ├── data_dictionary_preliminary.csv
 │   ├── phase_1_dataset_report.md
 │   ├── phase_2_cleaning_report.md
 │   ├── phase_3_eda_report.md
@@ -155,8 +156,22 @@ Maharashtra-PowerGrid-Intelligence/
 ├── powerbi/
 │   └── maharashtra_powergrid_dashboard.pbix
 │
+├── .gitignore
 └── README.md
 ```
+
+### Dataset Setup
+
+The cleaned dataset is provided as a compressed ZIP archive to keep the repository lightweight.
+
+Before running the Python notebooks:
+
+1. Download `maharashtra_electricity_cleaned.zip` from the `01Dataset` folder.
+2. Extract the ZIP archive inside the `01Dataset` folder.
+3. Ensure the extracted file is named `maharashtra_electricity_cleaned.csv`.
+
+The notebooks use this extracted CSV file as their input dataset.
+
 
 ## Limitations & Assumptions
 
