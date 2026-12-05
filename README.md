@@ -115,6 +115,20 @@ An interactive dashboard consisting of four pages:
 - Temperature versus electricity demand.
 - Electricity shortage across ENSO phases.
 
+## Dashboard Preview
+
+### 1. Executive Overview
+![Executive Overview](images/dashboard_overview.png)
+
+### 2. City & Category Analysis
+![City and Category Analysis](images/city_category_analysis.png)
+
+### 3. Electricity Shortage Trends
+![Electricity Shortage Trends](images/shortage_trends.png)
+
+### 4. Energy & Environmental Analysis
+![Energy and Environmental Analysis](images/energy_environmental_analysis.png)
+
 ## Key Analytical Findings
 
 The following findings are derived from the synthetic dataset:
